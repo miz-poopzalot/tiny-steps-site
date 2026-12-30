@@ -3,24 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tiny Steps</title>
+<title>Tiny Steps: small habits, gentle reminders</title>
+<meta name="description" content="Tiny Steps helps you build healthy habits one small step at a time, with gentle reminders. No account, no ads, and your habits stay on your phone.">
+<link rel="icon" href="favicon.png">
 <style>
-  body{font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:640px;margin:0 auto;padding:48px 20px;color:#1f2a24;background:#f6f3ec}
-  h1{font-size:40px;margin:0}p.lead{font-size:19px;color:#4b5650}a{color:#2f7d5b}
-  ul{padding-left:20px}footer{margin-top:40px;font-size:14px;color:#6b756f}
+  *{box-sizing:border-box}
+  body{font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1f2a24;background:#f6f3ec}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 20px}
+  header{display:flex;align-items:center;gap:20px}
+  header img{width:88px;height:88px;border-radius:22px;flex:none}
+  h1{font-size:40px;line-height:1.1;margin:0}
+  h2{font-size:24px;margin:40px 0 8px}
+  p.lead{font-size:19px;color:#4b5650;margin:20px 0}
+  a{color:#2f7d5b}
+  ul{padding-left:20px}
+  .status{display:inline-block;background:#dcefe4;color:#1f3a2c;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
+  .gallery{display:flex;gap:16px;overflow-x:auto;padding:8px 20px 20px;margin:0 -20px;scroll-snap-type:x mandatory}
+  .gallery img{width:240px;height:auto;aspect-ratio:9/16;border-radius:18px;flex:none;scroll-snap-align:start;box-shadow:0 6px 20px rgba(31,42,36,.15)}
+  footer{margin-top:40px;font-size:14px;color:#5f6a64}
 </style>
 </head>
 <body>
-<h1>🌱 Tiny Steps</h1>
-<p class="lead">Custom daily reminders that build up micro habits, whether you want to lose weight, live healthier, manage stress or learn a new skill.</p>
+<div class="wrap">
+<header>
+  <img src="img/icon-192.png" alt="Tiny Steps icon: small footprints climbing to a big amber footprint">
+  <h1>Tiny Steps</h1>
+</header>
+<p class="lead">Build healthy habits one small step at a time: 5 squats, a glass of water, a 2-minute stretch. Small enough to do on a busy day, and they add up.</p>
+<p><span class="status">Coming soon to Google Play · now in testing</span></p>
+
+<div class="gallery" aria-label="Screenshots">
+  <img src="img/screenshot-1.jpg" alt="Today screen with the day's tiny steps, some ticked off" loading="lazy">
+  <img src="img/screenshot-2.jpg" alt="Logging a slip for late-night snacking with a reason" loading="lazy">
+  <img src="img/screenshot-3.jpg" alt="Progress for the last 30 days: build score, clean days and streaks" loading="lazy">
+  <img src="img/screenshot-4.jpg" alt="Insights and how well each habit is sticking" loading="lazy">
+  <img src="img/screenshot-5.jpg" alt="My habits, with one habit paused for a week" loading="lazy">
+  <img src="img/screenshot-6.jpg" alt="Reminder settings and the note that data stays on the phone" loading="lazy">
+</div>
+
+<h2>What it does</h2>
 <ul>
-  <li>Habits to build, with reminders on your phone</li>
-  <li>Habits to break, with slips and reasons</li>
-  <li>Progress you can see: streaks, patterns and insights</li>
-  <li>Meal logging, with an optional Meal Coach</li>
+  <li>Habits to build, with reminders on your phone. Tap Done, Snooze or Not today right from the notification</li>
+  <li>Habits to break, with a gentle heads-up and slips with reasons, so you can spot your triggers</li>
+  <li>Pause a habit on busy weeks; paused and skipped days don't break your streak</li>
+  <li>Weekly and monthly progress, streaks and simple insights</li>
+  <li>Away for two weeks? Reminders rest for three, then ask if you'd like to restart</li>
 </ul>
-<p>Your data stays on your phone. No accounts, no ads, no tracking.</p>
+
+<h2>Private by design</h2>
+<p>No account and no sign-up. Your habits stay on your phone and nothing is sent to us. No ads, no tracking. Back up and restore with a file you keep.</p>
 <p><a href="privacy.html">Privacy policy</a></p>
-<footer>Tiny Steps is a personal habit tracker, not a medical device. Questions: <a href="https://github.com/miz-poopzalot/tiny-steps-site/issues">open an issue</a>.</footer>
+
+<footer>Tiny Steps is a personal habit tracker, not a medical device. For health or weight-loss advice, talk to a qualified professional. Questions: <a href="https://github.com/miz-poopzalot/tiny-steps-site/issues">open an issue</a>.</footer>
+</div>
 </body>
 </html>
