@@ -20,6 +20,12 @@
   .status{display:inline-block;background:#dcefe4;color:#1f3a2c;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
   .gallery{display:flex;gap:16px;overflow-x:auto;padding:8px 20px 20px;margin:0 -20px;scroll-snap-type:x mandatory}
   .gallery img{width:240px;height:auto;aspect-ratio:9/16;border-radius:18px;flex:none;scroll-snap-align:start;box-shadow:0 6px 20px rgba(31,42,36,.15)}
+  .test{background:#fffdf8;border:1px solid #e4dfd3;border-radius:18px;padding:22px 24px;margin:32px 0 8px}
+  .test h2{margin:0 0 6px}
+  .test ol{padding-left:22px;margin:12px 0}
+  .test li{margin:6px 0}
+  .join{display:inline-block;background:#2f7d5b;color:#fffdf8;text-decoration:none;font-weight:600;border-radius:999px;padding:12px 22px;margin:4px 0 8px}
+  .small{font-size:14px;color:#5f6a64}
   footer{margin-top:40px;font-size:14px;color:#5f6a64}
 </style>
 </head>
@@ -30,7 +36,7 @@
   <h1>Tiny Steps</h1>
 </header>
 <p class="lead">Build healthy habits one small step at a time: 5 squats, a glass of water, a 2-minute stretch. Small enough to do on a busy day, and they add up.</p>
-<p><span class="status">Coming soon to Google Play · now in testing</span></p>
+<p><a class="status" href="#test" style="text-decoration:none">Coming soon to Google Play · help us test it</a></p>
 
 <div class="gallery" aria-label="Screenshots">
   <img src="img/screenshot-1.jpg" alt="Today screen with the day's tiny steps, some ticked off" loading="lazy">
@@ -40,6 +46,19 @@
   <img src="img/screenshot-5.jpg" alt="My habits, with one habit paused for a week" loading="lazy">
   <img src="img/screenshot-6.jpg" alt="Reminder settings and the note that data stays on the phone" loading="lazy">
 </div>
+
+
+<section class="test" id="test">
+  <h2>Help test Tiny Steps</h2>
+  <p>Before Tiny Steps can go live on Google Play, Google needs 12 people to test it for 14 days. If you have an Android phone, you can help in about 2 minutes.</p>
+  <ol>
+    <li><a class="join" href="https://groups.google.com/g/tinystepstesters" rel="noopener">Join the tester group</a><br><span class="small">Sign in with the Google account you use on your Android phone, then tap Join group. You'll get an email with these steps.</span></li>
+    <li>On your Android phone, open <a href="https://play.google.com/apps/testing/io.github.mizpoopzalot.tinysteps" rel="noopener">the testing link</a> and tap <b>Become a tester</b>.</li>
+    <li>Tap <b>Download it on Google Play</b>, install Tiny Steps, open it once and allow notifications.</li>
+  </ol>
+  <p>Please keep it installed for at least 14 days and open it every few days. If people leave early, I might fall short of the 12 Google needs.</p>
+  <p class="small">Things to try: add 1 or 2 tiny habits with a reminder time; try Done, Snooze 30 min or Not today on a reminder; pause a habit for a week; check your week in Progress. Joining the group shares your email address with me only as the organiser of the test, so Google can let you install the app. Your habits stay on your phone.</p>
+</section>
 
 <h2>What it does</h2>
 <ul>
